@@ -15,6 +15,9 @@ jobs:
           unzip -o yoriichimark-src.zip
           mkdir -p src
           cp -r yoriichimark/src/. src/
+          rm -f src/main/java/com/example/yoriichimark/ModNetwork.java
+          rm -f src/main/java/com/example/yoriichimark/TogglePacket.java
+          find src -type f
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: 8.1.1
