@@ -9,6 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - run: unzip -o yoriichimark-src*.zip && mkdir -p src && cp -r yoriichimark/src/. src/
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: 8.1.1
